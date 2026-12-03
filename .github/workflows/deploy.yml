@@ -12,7 +12,7 @@ jobs:
     steps:
       # Les actions sont épinglées sur un commit précis (le commentaire indique la version) ;
       # Dependabot propose les mises à jour.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: withastro/action@56781b97402ce0487b7e61ce2cb960c0e2cc5289 # v3
         with: { node-version: 22 } # même version de Node que la CI
   deploy:
